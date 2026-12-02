@@ -1,0 +1,125 @@
+[
+  {
+    "profile": "K1",
+    "label": "K1 compact",
+    "pitch": 1.8,
+    "door_width": 0.9,
+    "shaft_width": 1.6,
+    "partition": 0.2,
+    "counts": [
+      2,
+      3,
+      4
+    ],
+    "evidence": "assumed_partition",
+    "source_model": "KONE MonoSpace 4 Pro / 500 DX, 9 persons / 680 kg, side opening",
+    "source_pages": "PDF p.5 (printed p.5)",
+    "source_url": "https://www.kone.ee/Images/KONE%20MonoSpace%204%20DX%20Core%20and%20Pro%20planning%20guide_tcm142-142190.pdf",
+    "derivation": "1.600 + assumed 0.200 = 1.800 m"
+  },
+  {
+    "profile": "K2",
+    "label": "K2 compact",
+    "pitch": 1.95,
+    "door_width": 1.0,
+    "shaft_width": 1.75,
+    "partition": 0.2,
+    "counts": [
+      2,
+      3,
+      4
+    ],
+    "evidence": "assumed_partition",
+    "source_model": "KONE MonoSpace 4 Pro / 500 DX, 9 persons / 680 kg, side opening, wider entrance",
+    "source_pages": "PDF p.5 (printed p.5)",
+    "source_url": "https://www.kone.ee/Images/KONE%20MonoSpace%204%20DX%20Core%20and%20Pro%20planning%20guide_tcm142-142190.pdf",
+    "derivation": "1.750 + assumed 0.200 = 1.950 m"
+  },
+  {
+    "profile": "O1",
+    "label": "O1 intermediate",
+    "pitch": 2.25,
+    "door_width": 0.8,
+    "shaft_width": 2.05,
+    "partition": 0.2,
+    "counts": [
+      2,
+      3,
+      4
+    ],
+    "evidence": "assumed_partition",
+    "source_model": "Otis Gen2 MRL, 680 kg, centre opening",
+    "source_pages": "PDF p.12 (printed pp.21-22), 680 kg / CO / 800 mm / HW 2050 mm",
+    "source_url": "https://assets.otiscreate.com/iaastorage/ProductDirectory/Translation/Brochure/CL_39/P_77/Gen2_Brochure_taiwann.pdf",
+    "derivation": "2.050 + assumed 0.200 = 2.250 m"
+  },
+  {
+    "profile": "M1",
+    "label": "M1 intermediate",
+    "pitch": 2.3876,
+    "door_width": 0.9144,
+    "shaft_width": 2.286,
+    "partition": 0.1016,
+    "counts": [
+      2,
+      3
+    ],
+    "evidence": "documented_group",
+    "source_model": "Mitsubishi Diamond-Trac, 2000 lb front opening, identical orientation",
+    "source_pages": "PDF p.8-9 (printed pp.13-16)",
+    "source_url": "https://www.mitsubishielevator.com/uploads/files/pdf/elevators/machine-room-less/2015_DT_brochure.pdf",
+    "derivation": "7 ft 6 in + 4 in = 94 in = 2.3876 m; AH2=15 ft 4 in, AH3=23 ft 2 in"
+  },
+  {
+    "profile": "M2",
+    "label": "M2 wide",
+    "pitch": 2.6923999999999997,
+    "door_width": 1.0668,
+    "shaft_width": 2.5907999999999998,
+    "partition": 0.1016,
+    "counts": [
+      2,
+      3
+    ],
+    "evidence": "documented_group",
+    "source_model": "Mitsubishi Diamond-Trac, 2500 lb front opening",
+    "source_pages": "PDF p.8-9 (printed pp.13-16)",
+    "source_url": "https://www.mitsubishielevator.com/uploads/files/pdf/elevators/machine-room-less/2015_DT_brochure.pdf",
+    "derivation": "8 ft 6 in + 4 in = 106 in = 2.6924 m; AH2=17 ft 4 in, AH3=26 ft 2 in"
+  },
+  {
+    "profile": "M3",
+    "label": "M3 wide",
+    "pitch": 3.0225999999999997,
+    "door_width": 1.2191999999999998,
+    "shaft_width": 2.921,
+    "partition": 0.1016,
+    "counts": [
+      2,
+      3
+    ],
+    "evidence": "documented_group",
+    "source_model": "Mitsubishi Diamond-Trac, 4000 lb front opening",
+    "source_pages": "PDF p.8-9 (printed pp.13-16)",
+    "source_url": "https://www.mitsubishielevator.com/uploads/files/pdf/elevators/machine-room-less/2015_DT_brochure.pdf",
+    "derivation": "9 ft 7 in + 4 in = 119 in = 3.0226 m; AH2=19 ft 6 in, AH3=29 ft 5 in"
+  },
+  {
+    "profile": "R",
+    "label": "R reference",
+    "pitch": 2.5,
+    "door_width": 0.9,
+    "shaft_width": 0.0,
+    "partition": 0.0,
+    "counts": [
+      2,
+      3,
+      4
+    ],
+    "evidence": "synthetic_reference",
+    "source_model": "Original 2.5 m spacing reference, not a sourced manufacturer plan",
+    "source_pages": "not applicable",
+    "source_url": "",
+    "derivation": "Original geometry, evaluated on matched new cases"
+  }
+]

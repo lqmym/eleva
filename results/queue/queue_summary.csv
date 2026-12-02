@@ -1,0 +1,97 @@
+method_key,method,metric,mean,ci_low,ci_high,independent_clusters
+ours,Ours,trip_time,71.94666666666664,62.58691666666667,82.00674999999997,60
+ours,Ours,social_exposure,4.372646383018347,2.7077000081484375,6.2850243414108515,60
+ours,Ours,completed,1.0,1.0,1.0,60
+ours,Ours,station_reachable,1.0,1.0,1.0,60
+equal_weights,Equal weights,trip_time,79.8958333333333,68.51645833333333,92.2542708333333,60
+equal_weights,Equal weights,social_exposure,5.50906282282134,3.463098976915436,7.782215293755407,60
+equal_weights,Equal weights,completed,1.0,1.0,1.0,60
+equal_weights,Equal weights,station_reachable,1.0,1.0,1.0,60
+without_t1,w/o T1 (delete),trip_time,72.47749999999996,62.645583333333335,83.19679166666663,60
+without_t1,w/o T1 (delete),social_exposure,4.177749912986283,2.48392016245091,6.129896548315836,60
+without_t1,w/o T1 (delete),completed,1.0,1.0,1.0,60
+without_t1,w/o T1 (delete),station_reachable,1.0,1.0,1.0,60
+retuned_without_t1,w/o T1 (retuned),trip_time,71.12166666666664,61.43183333333334,81.56754166666661,60
+retuned_without_t1,w/o T1 (retuned),social_exposure,3.5464516324802924,2.093494445108923,5.266096929589596,60
+retuned_without_t1,w/o T1 (retuned),completed,1.0,1.0,1.0,60
+retuned_without_t1,w/o T1 (retuned),station_reachable,1.0,1.0,1.0,60
+free_without_t1,w/o T1 (free),trip_time,72.0183333333333,62.123312500000004,82.86544791666662,60
+free_without_t1,w/o T1 (free),social_exposure,3.8969141737853827,2.313470756371236,5.769121435017491,60
+free_without_t1,w/o T1 (free),completed,1.0,1.0,1.0,60
+free_without_t1,w/o T1 (free),station_reachable,1.0,1.0,1.0,60
+t1_only,T1 only,trip_time,100.78749999999997,88.65406249999997,113.0667708333333,60
+t1_only,T1 only,social_exposure,8.985122132505639,6.780351500603055,11.311950722825156,60
+t1_only,T1 only,completed,1.0,1.0,1.0,60
+t1_only,T1 only,station_reachable,1.0,1.0,1.0,60
+without_t2,w/o T2 (delete),trip_time,73.07874999999997,62.89329166666667,84.09231249999993,60
+without_t2,w/o T2 (delete),social_exposure,4.155246543430097,2.4886516926263305,6.129655538055707,60
+without_t2,w/o T2 (delete),completed,1.0,1.0,1.0,60
+without_t2,w/o T2 (delete),station_reachable,1.0,1.0,1.0,60
+retuned_without_t2,w/o T2 (retuned),trip_time,72.07541666666664,61.89989583333333,83.24299999999997,60
+retuned_without_t2,w/o T2 (retuned),social_exposure,4.003678370431578,2.3655052057576915,5.955878932443778,60
+retuned_without_t2,w/o T2 (retuned),completed,1.0,1.0,1.0,60
+retuned_without_t2,w/o T2 (retuned),station_reachable,1.0,1.0,1.0,60
+free_without_t2,w/o T2 (free),trip_time,72.07541666666664,61.89989583333333,83.24299999999997,60
+free_without_t2,w/o T2 (free),social_exposure,4.003678370431578,2.3655052057576915,5.955878932443778,60
+free_without_t2,w/o T2 (free),completed,1.0,1.0,1.0,60
+free_without_t2,w/o T2 (free),station_reachable,1.0,1.0,1.0,60
+t2_only,T2 only,trip_time,89.7833333333333,79.07041666666663,100.6583333333333,60
+t2_only,T2 only,social_exposure,6.858014685352443,4.812678863086176,9.05763415498835,60
+t2_only,T2 only,completed,1.0,1.0,1.0,60
+t2_only,T2 only,station_reachable,1.0,1.0,1.0,60
+without_t3,w/o T3 (delete),trip_time,98.69458333333331,87.32367708333331,110.1917708333333,60
+without_t3,w/o T3 (delete),social_exposure,8.353742649181417,6.23736394513221,10.5572357933457,60
+without_t3,w/o T3 (delete),completed,1.0,1.0,1.0,60
+without_t3,w/o T3 (delete),station_reachable,1.0,1.0,1.0,60
+retuned_without_t3,w/o T3 (retuned),trip_time,98.8458333333333,87.52499999999996,110.30010416666663,60
+retuned_without_t3,w/o T3 (retuned),social_exposure,8.360835631696741,6.243171749460715,10.562946981843274,60
+retuned_without_t3,w/o T3 (retuned),completed,1.0,1.0,1.0,60
+retuned_without_t3,w/o T3 (retuned),station_reachable,1.0,1.0,1.0,60
+free_without_t3,w/o T3 (free),trip_time,100.01083333333331,89.21333333333332,110.8583958333333,60
+free_without_t3,w/o T3 (free),social_exposure,8.73540753218208,6.72158313818155,10.82630046358038,60
+free_without_t3,w/o T3 (free),completed,1.0,1.0,1.0,60
+free_without_t3,w/o T3 (free),station_reachable,1.0,1.0,1.0,60
+t3_only,T3 only,trip_time,72.13749999999997,61.933125,83.31697916666661,60
+t3_only,T3 only,social_exposure,3.9490367618845736,2.312096998740554,5.891187126696945,60
+t3_only,T3 only,completed,1.0,1.0,1.0,60
+t3_only,T3 only,station_reachable,1.0,1.0,1.0,60
+minimax,Minimax,trip_time,93.4708333333333,80.60812499999997,106.8917708333333,60
+minimax,Minimax,social_exposure,7.477277696505198,5.1857143519685795,9.963363527277558,60
+minimax,Minimax,completed,1.0,1.0,1.0,60
+minimax,Minimax,station_reachable,1.0,1.0,1.0,60
+nearest_car,Nearest car,trip_time,99.19166666666663,86.35822916666665,112.00864583333328,60
+nearest_car,Nearest car,social_exposure,8.881286650722256,6.265730926707174,11.621916431481523,60
+nearest_car,Nearest car,completed,1.0,1.0,1.0,60
+nearest_car,Nearest car,station_reachable,1.0,1.0,1.0,60
+oracle,Oracle,trip_time,62.8375,55.416666666666664,70.97083333333332,60
+oracle,Oracle,social_exposure,2.5883094955920467,1.5668614813092185,3.7688135071339883,60
+oracle,Oracle,completed,1.0,1.0,1.0,60
+oracle,Oracle,station_reachable,1.0,1.0,1.0,60
+ridge,Ridge,trip_time,101.32541666666664,90.94407291666664,111.78051041666664,60
+ridge,Ridge,social_exposure,8.635001847265071,6.7659585472677275,10.59588326179035,60
+ridge,Ridge,completed,1.0,1.0,1.0,60
+ridge,Ridge,station_reachable,1.0,1.0,1.0,60
+random_forest,RF,trip_time,81.5520833333333,72.10620833333334,91.41089583333333,60
+random_forest,RF,social_exposure,6.013743287772382,4.3580867751611665,7.861967316089777,60
+random_forest,RF,completed,1.0,1.0,1.0,60
+random_forest,RF,station_reachable,1.0,1.0,1.0,60
+hist_gradient_boosting,GBDT,trip_time,83.99291666666664,73.78842708333333,94.8916875,60
+hist_gradient_boosting,GBDT,social_exposure,6.575474764224906,4.786474648012266,8.54790012725389,60
+hist_gradient_boosting,GBDT,completed,1.0,1.0,1.0,60
+hist_gradient_boosting,GBDT,station_reachable,1.0,1.0,1.0,60
+mlp,MLP,trip_time,86.62708333333333,76.89870833333333,96.95466666666667,60
+mlp,MLP,social_exposure,6.463716505325426,4.85040263375996,8.258232111873529,60
+mlp,MLP,completed,1.0,1.0,1.0,60
+mlp,MLP,station_reachable,1.0,1.0,1.0,60
+pairwise_ltr,Linear LTR,trip_time,104.53999999999998,94.554875,114.74360416666663,60
+pairwise_ltr,Linear LTR,social_exposure,9.28875894086759,7.517821290632098,11.210067329200694,60
+pairwise_ltr,Linear LTR,completed,1.0,1.0,1.0,60
+pairwise_ltr,Linear LTR,station_reachable,1.0,1.0,1.0,60
+lambdamart,LambdaMART,trip_time,79.40166666666666,70.39617708333333,88.85710416666666,60
+lambdamart,LambdaMART,social_exposure,5.868778333840146,4.135348778128145,7.833600869465843,60
+lambdamart,LambdaMART,completed,1.0,1.0,1.0,60
+lambdamart,LambdaMART,station_reachable,1.0,1.0,1.0,60
+random_50,Random,trip_time,100.795125,92.68183145833333,109.09118249999999,60
+random_50,Random,social_exposure,8.573486018859976,7.148642953401231,10.057993490042263,60
+random_50,Random,completed,1.0,1.0,1.0,60
+random_50,Random,station_reachable,1.0,1.0,1.0,60

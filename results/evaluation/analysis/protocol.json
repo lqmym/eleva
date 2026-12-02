@@ -1,0 +1,46 @@
+{
+  "queue_inputs": [
+    "current_floor",
+    "target_floor",
+    "door_distance_m",
+    "visible_queue_count",
+    "elevator_floor",
+    "elevator_direction"
+  ],
+  "station_inputs": [
+    "button_distance_grid",
+    "max_button_distance_grid",
+    "nearest_person_distance_grid",
+    "passenger_count",
+    "nearest_corner_distance_grid",
+    "max_corner_distance_grid",
+    "lateral_distance_to_centerline_grid"
+  ],
+  "source": "M3",
+  "source_pitch": 3.0226,
+  "queue_training_pool": 150,
+  "training_per_repeat": 120,
+  "test_conditions": 60,
+  "repeats": 10,
+  "fractions": [
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "source_subsets_reused": true,
+  "spacing_targets": [
+    "K1",
+    "K2",
+    "O1",
+    "M1",
+    "M2"
+  ],
+  "transfer_uses_frozen_current_six_input_models": true,
+  "bootstrap_resamples": 20000,
+  "paired_p_adjustment": "Holm within metric and evaluation scope",
+  "lambda_tuning_restricted_to_each_fraction": true,
+  "original_results_preserved": true,
+  "scoring_latency_remeasured": true,
+  "strict_ablation_removes_access_ties": true
+}

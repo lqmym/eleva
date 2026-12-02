@@ -1,0 +1,40 @@
+{
+  "figures": [
+    {
+      "number": 1,
+      "path": "figures/system_overview.pdf"
+    },
+    {
+      "number": 2,
+      "path": "figures/decision_geometry.pdf"
+    },
+    {
+      "number": 3,
+      "path": "figures/lobby_policy_comparison.pdf"
+    },
+    {
+      "number": 4,
+      "path": "figures/lobby_term_ablation.pdf"
+    },
+    {
+      "number": 5,
+      "path": "figures/lobby_spacing_transfer.pdf"
+    },
+    {
+      "number": 6,
+      "path": "figures/cabin_policy_comparison.pdf"
+    },
+    {
+      "number": 7,
+      "path": "figures/cabin_term_ablation.pdf"
+    },
+    {
+      "number": 8,
+      "path": "figures/training_data_sensitivity.pdf"
+    }
+  ],
+  "queue_source": "unified_framework_rerun60_v1",
+  "station_source": "station_button_euclidean_results_v1",
+  "transfer_and_data_fractions_recomputed": true,
+  "old_local_overleaf_root_unchanged": true
+}

@@ -1,0 +1,63 @@
+{
+  "development_conditions_per_count": 40,
+  "test_conditions_per_count": 60,
+  "original_development_split": "validation",
+  "objective": "mean target-floor arrival time only",
+  "retained_three_terms": true,
+  "weight_minimum": 0.1,
+  "grid_step": 0.05,
+  "weight_ties": [
+    "distance to equal weights",
+    "fixed weight order"
+  ],
+  "candidate_ties": [
+    "score rounded to 10 decimals",
+    "accessibility",
+    "candidate ID"
+  ],
+  "training_inputs": [
+    "current_floor",
+    "target_floor",
+    "door_distance_m",
+    "visible_queue_count",
+    "elevator_floor",
+    "elevator_direction"
+  ],
+  "reference_policies": [
+    "nearest_door",
+    "shortest_queue",
+    "nearest_car",
+    "minimax",
+    "equal_weights",
+    "random_50",
+    "oracle"
+  ],
+  "trainable_methods": [
+    "ours",
+    "ridge",
+    "random_forest",
+    "hist_gradient_boosting",
+    "mlp",
+    "pairwise_ltr",
+    "lambdamart"
+  ],
+  "learner_fitting_repeats": 10,
+  "repeats_change": "initialization and LambdaMART inner splits, not development membership",
+  "lambda_tuning": "3-fold condition-grouped training-only validation, 3 configurations; trip-time objective",
+  "target_layouts": [
+    "K1_2cars",
+    "K1_4cars",
+    "K2_2cars",
+    "K2_4cars",
+    "M1_2cars",
+    "M2_2cars",
+    "M3_2cars",
+    "O1_2cars",
+    "O1_4cars"
+  ],
+  "fitting_protocol": "separate target-layout refit for Ours and all six learners",
+  "source_reference": "frozen three-car 3.0226 m models trained on their original 120-condition subsets",
+  "physical_outcomes_reused": true,
+  "prospectively_unseen_test": false,
+  "latex_modified": false
+}

@@ -1,0 +1,11 @@
+{
+  "weights": [
+    0.1,
+    0.8,
+    0.1
+  ],
+  "source": "all questionnaire layouts; deployment fit, not CV estimate",
+  "eta_Q": 1,
+  "eta_P": 1,
+  "grid_step": 0.05
+}

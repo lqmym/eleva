@@ -1,0 +1,13 @@
+{
+  "cpu": "Intel(R) Core(TM) i9-14900KF",
+  "python": "3.12.2",
+  "numpy": "1.26.4",
+  "sklearn": "1.5.1",
+  "lightgbm": "4.7.0",
+  "threads": 1,
+  "measured_versions": 10,
+  "measured_decisions_per_version": 60,
+  "warmup_per_version": 5,
+  "includes": "scoring and deterministic tie-breaking",
+  "excludes": "perception, feature extraction, loading, planning, control"
+}
